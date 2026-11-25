@@ -33,7 +33,7 @@ def _guess_mime(path):
     ext = Path(path).suffix.lower()
     mime = _MIME_MAP.get(ext) or mimetypes.guess_type(str(path))[0]
     if not mime:
-        raise ValueError(f"Unknown MIME type for extension: {ext}")
+        raise ValueError(f"unknown MIME type for extension: {ext}")
     return mime
 
 
